@@ -1,17 +1,12 @@
 ### Wassup 👋
 
-I'm Mihail - a software engineering student at NSU, focused on **Android development (Kotlin/Compose)**, with a growing interest in **Edge AI & on-device models**
+I'm Michael, a software engineering student at NSU. I build **Android apps with Kotlin & Compose** and I'm into **on-device AI**
 
-### 🏆 Highlights
-- **Award Winner** - Big Challenges 26' (Big Data & AI)
-- **Finalist** - PROD 25' (Mobile Development)
-- **Finalist** - National Technological Olympiad (NTO) 26' (Mobile Development)
+**Highlights**
+- Award Winner · Big Challenges '26 (Big Data & AI) - [BookWeaver](https://github.com/lapcevichme/BookWeaver)
+- Finalist · NTO '26 & PROD '25 (Mobile Development)
+- Hackathons: 🥈 MEPhI ×2 - [MeowScribe](https://github.com/lapcevichme/meow-scribe), [PromptRadar](https://github.com/lapcevichme/chupapis-prompt-radar) · 🥈 SibCode - [AdPilot](https://github.com/lapcevichme/chupapis-ad-slop)
 
-### Tech Stack
-- **Mobile:** Kotlin, Jetpack Compose, Coroutines, StateFlow, Hilt, Room, Ktor, ExoPlayer
-- **Backend & Tooling:** Python, FastAPI, Pydantic, Docker, Git, Linux
-- **AI & Local LLMs:** Ollama, ComfyUI, OpenRouter, on-device experimentation
+**Stack:** Kotlin · Jetpack Compose · Coroutines · Hilt · Room · Ktor · ExoPlayer · llama.cpp · ComfyUI · Python · FastAPI · Docker
 
-### Currently exploring
-- Running compact language models locally on my phone
-- Learning C, CdM-8 Assembly, Haskell (why), Bash at University
+**Now:** running small LLMs on my phone; at uni - C, CdM-8 assembly, Haskell (why), Bash
