@@ -1,12 +1,14 @@
 ### Wassup 👋
 
-I'm Michael, a software engineering student at NSU. I build **Android apps with Kotlin & Compose** and I'm into **on-device AI**
+I'm Michael, a software engineering student at NSU. I build Android apps with Kotlin and Jetpack Compose, and I'm into on-device AI.
 
-**Highlights**
-- Award Winner · Big Challenges '26 (Big Data & AI) - [BookWeaver](https://github.com/lapcevichme/BookWeaver)
-- Finalist · NTO '26 & PROD '25 (Mobile Development)
-- Hackathons: 🥈 MEPhI ×2 - [MeowScribe](https://github.com/lapcevichme/meow-scribe), [PromptRadar](https://github.com/lapcevichme/chupapis-prompt-radar) · 🥈 SibCode - [AdPilot](https://github.com/lapcevichme/chupapis-ad-slop)
+Some things I've built for competitions and hackathons:
+- [BookWeaver](https://github.com/lapcevichme/BookWeaver), which won an award at Big Challenges '26 (Big Data & AI)
+- [MeowScribe](https://github.com/lapcevichme/meow-scribe) and [PromptRadar](https://github.com/lapcevichme/chupapis-prompt-radar), 2nd place twice at MEPhI hackathons
+- [AdPilot](https://github.com/lapcevichme/chupapis-ad-slop), 2nd place at SibCode
 
-**Stack:** Kotlin · Jetpack Compose · Coroutines · Hilt · Room · Ktor · ExoPlayer · llama.cpp · ComfyUI · Python · FastAPI · Docker
+I also made the finals in Mobile Development at NTO '26 and PROD '25.
 
-**Now:** running small LLMs on my phone; at uni - C, CdM-8 assembly, Haskell (why), Bash
+Right now I'm running small LLMs on my phone. At uni, it's C, CdM-8 assembly, Haskell (why), and Bash.
+
+Stack: Kotlin, Jetpack Compose, Coroutines, Hilt, Room, Ktor, ExoPlayer, llama.cpp, ComfyUI, Python, FastAPI, Docker.
